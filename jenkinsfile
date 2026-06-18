@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/akshatauppar/mavenjenkins.git'
+                    url: 'https://github.com/akshatauppar/selenium.git'
             }
         }
 
@@ -29,7 +29,8 @@ pipeline {
 
         stage('Run Application') {
             steps {
-                sh 'java -jar target/mavenjenkins-1.0-SNAPSHOT.jar'
+                echo 'Running Selenium Application' 
+                echo 'https://www.saucedemo.com'
             }
         }
     }
